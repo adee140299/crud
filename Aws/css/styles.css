@@ -1,0 +1,146 @@
+body{
+    background-image: url('registration_background.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+   
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    
+}
+.heading{
+    text-align: center;
+    color: red;
+   
+}
+.form{
+    border: 2px solid black;
+    text-align: center;
+    padding-left: -200px;
+    /* background-color: transparent;
+    opacity: 1; */
+    background: rgba(8, 8, 8, 0.5);
+    width:50%;
+    position: relative;
+    left:300px;
+    top:0px;
+
+   
+    
+}
+label{
+    font-size: 20px;
+    color: white;
+    
+    
+    
+}
+input{
+    margin-bottom: 20px;
+    padding:5px;
+    border-radius: 5px;
+}
+.age{
+    position: relative;
+    left:-20px;
+}
+.age_input{
+    position: relative;
+    left:20px;
+}
+.address{
+    position: relative;
+    left:-20px;
+}
+textarea{
+    border-radius: 5px;
+
+}
+.select_address{
+    position: relative;
+    left:-50px;
+}
+#country,#state,#city{
+position: relative;
+left:-30px;
+padding: 5px;
+width:200px;
+}
+.gender{
+    margin-left: -80px;
+}
+#hobbies{
+    margin-left: -200px;
+}
+.checkbox{
+    /* margin-left:0px; */
+    position: relative;
+    top:-20px;
+    left:100px;
+    
+
+}
+.swimming{
+    margin-left: 20px;
+}
+.qualification{
+    position: relative;
+    left:-50px;
+}
+.submit{
+    margin-top: 20px;
+    background-color: red;
+    cursor: pointer;
+}
+.reset{
+    background-color: green;
+    cursor: pointer;
+}
+.parsley-errors-list {
+    margin-top: -45px; /* Adjust as needed */
+    margin-left: 475px;
+    color: red; /* Error message color */
+    font-size: 12px; /* Font size of error messages */
+}
+
+/* Mobile view */
+@media only screen and (max-width: 767px) {
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-image: url('registration_background.jpg');
+        background-repeat: no-repeat;
+        background-size:cover;
+        
+        
+        
+    
+    }
+    .form{
+        position: relative;
+        left:0px;
+        width:100%;
+        padding-right: 10%;
+    }
+    label{
+        font-size: 16px;
+    }
+    input[type="text"]{
+        width: 100px;
+        height: 10px;
+    }
+    
+    select{
+        width: 100px;
+        height: 30px;
+    }
+    .select_csc{
+        position: relative;
+        left:40px;
+        
+    }
+}
+

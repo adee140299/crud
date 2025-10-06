@@ -1,0 +1,46 @@
+.form_div1
+{
+    border: 2px solid black;
+    width:50%;
+    padding: 50px;
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform: translate(-50%, -50%);
+
+}
+#new_password_heading
+{
+    color:red;
+    text-align: center;
+    position: relative;
+    top:-30px; 
+}
+input[type=password]
+{
+    width: 50%;
+    display: inline;
+    position: relative;
+    left:30px;
+
+}
+.parsley-errors-list {
+    
+    color: red; 
+    font-size: 16px;
+    margin-left: -15px;
+
+}
+input[type=text]
+{
+    width: 50%;
+    display: inline;
+    position: relative;
+    left:30px;
+
+}
+.custom-width-alert {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }

@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html
+{
+    height: 100%;
+
+}
+
+body
+{
+    background-image: url('registration_background.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.form_div1
+{
+    border: 2px solid black;
+    padding: 100px;
+    box-sizing: border-box;
+    width:50%;
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform: translate(-50%, -50%);
+    background: rgba(8, 8, 8, 0.5);
+}
+.reset
+{
+    margin-left: 10px;
+}
+#login_heading
+{
+    color:red;
+    text-align: center;
+    position: relative;
+    top:-50px;
+}
+.signup_label,.show_pass_label,.user_email_label,.password_label
+{
+    color:white;
+
+}
+.forgot_password_anchor,.signup_anchor
+{
+  text-decoration: none;
+  color:orange;
+}
+.parsley-errors-list {
+    
+    color: red; 
+    font-size: 16px;
+    margin-left: 100px;
+
+}
+/* #user_email
+{
+    width: 75%;
+    display: inline;
+    position: relative;
+    left:120px;
+    top:-30px;
+
+} */
+input[type=text]
+{
+    width: 73%;
+    display: inline;
+    position: relative;
+    left:25px;
+    
+}
+  input[type=password] 
+{
+    width: 75%;
+    display: inline;
+    position: relative;
+    left:25px;
+}
+span
+{
+  color: red;
+  font-size: 25px;
+}
+.custom-width-alert {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }

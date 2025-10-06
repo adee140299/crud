@@ -1,0 +1,112 @@
+.new_form_button{
+    position: relative;
+    left: 10px;
+    margin-bottom: 10px;
+}
+.new_form{
+    text-decoration: none;
+    color:white;
+    
+}
+.new_form:hover{
+    text-decoration: none;
+    cursor: pointer;
+    color:white;
+}
+/* .label_import_file{
+    position: relative;
+    left:0px;
+}
+.import_file{
+    position: relative;
+    left:0px;
+} */
+.import_button{
+    position: relative;
+    left:-90px;
+    margin-bottom: 10px;
+}
+.export_button{
+    position: relative;
+    top:-65px;
+    left:470px;
+}
+.select_all{
+    position: relative;
+    top:-60px;
+}
+.table{
+    position: relative;
+    top:0px;
+    z-index: 0;
+}
+.logout_button
+{
+    position:absolute;
+    top:10px;
+    left:90%;
+}
+.custom-width-alert {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0px;
+  }
+#search_bar
+{
+  position:absolute;
+  left:580px;
+  top:110px;
+
+}
+.name_filter
+{
+    position: relative;
+    left:10px;
+    top:0px;
+    cursor: pointer;
+}
+.mobile_filter
+{
+    position: relative;
+    left:20px;
+    top:0px;
+    cursor: pointer;
+}
+.email_filter
+{
+    position: relative;
+    left:190px;
+    top:0px;
+    cursor: pointer;
+}
+.dropdown-content 
+{
+    display:none;
+    position: absolute;
+    top:-300px;
+    background-color:white;
+    min-width: 160px;
+    overflow: auto;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content input
+ {
+    width:200px;
+    display: block;
+  }
+  .dropdown-content button
+  {
+    position: relative;
+    left:60px;
+  }
+.show {display: block;}
+.fa-xmark
+{
+  cursor: pointer;
+  position: relative;
+  left:170px;
+  font-size: 20px;
+  color:red;
+}
